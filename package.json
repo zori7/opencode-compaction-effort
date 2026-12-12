@@ -1,0 +1,19 @@
+{
+  "name": "opencode-compaction-effort",
+  "version": "0.1.0",
+  "description": "OpenCode plugin: send compaction requests with the session's reasoning effort, so a local server's prefix cache is reused instead of prefilling the whole conversation again",
+  "type": "module",
+  "exports": "./index.ts",
+  "files": ["index.ts", "README.md", "LICENSE"],
+  "keywords": ["opencode", "opencode-plugin", "compaction", "prefix-cache", "reasoning-effort", "local-llm", "qwen"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zori7/opencode-compaction-effort.git"
+  },
+  "publishConfig": { "access": "public" },
+  "devDependencies": {
+    "@opencode/plugin": "latest",
+    "@types/node": "latest"
+  }
+}
